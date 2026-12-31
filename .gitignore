@@ -1,0 +1,12 @@
+# Środowisko i pliki tymczasowe Pythona
+.venv/
+__pycache__/
+.pytest_cache/
+
+# Dane pobierane automatycznie przez data/download.py
+data/raw/
+data/processed/
+
+# Ustawienia edytorów
+.idea/
+.vscode/
